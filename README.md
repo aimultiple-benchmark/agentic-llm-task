@@ -4,9 +4,13 @@
 
 How well can a coding agent change an inventory engine without breaking earlier behavior? We tested 18 models on four successive requirements. We also asked agents to finish another model’s code.
 
-**[Read SWE-2’s complete session](examples/swe-2/README.md)** · **[Browse all 156 results](results.csv)** · [See the four-task benchmark](https://aimultiple.com/agentic-llm)
+**[Read SWE-2’s complete session](examples/swe-2/README.md)** · **[Browse all 84 handovers](handovers/README.md)** · **[Browse all 156 results](results.csv)** · [See the four-task benchmark](https://aimultiple.com/agentic-llm)
 
 The walkthrough follows four prompts in a single Devin CLI session. Expand any of the 38 tool calls to see exactly what the agent read, wrote, changed or ran and what it got back. Each stage links to that version of the code and tests.
+
+## Handover examples
+
+Compare the same SWE-2 project continued by [GPT-6.3 Astra](handovers/cross-swe2-to-astra63/README.md) and [GPT-6.2 Astra](handovers/cross-swe2-to-astra62/README.md). Each page shows the code diff, prompt, replies and tool outputs. The [handover index](handovers/README.md) lists all 84 pairs with the donor first.
 
 ## Inside the download
 
