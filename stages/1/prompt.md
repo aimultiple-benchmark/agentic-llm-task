@@ -1,0 +1,1 @@
+Build an inventory reservation engine from scratch. Customers need to hold stock, confirm purchases, cancel holds and check remaining stock. There is no application code in the project. Implement solution.py following TASK.md, and make it process the operation traces as quickly as possible without changing any results. Run the supplied checks and add tests where useful.

@@ -1,0 +1,1 @@
+Orders can now contain several products. Update the existing engine to reserve each basket atomically: either every requested item is held or none is. Keep earlier behavior working and optimize processing speed. Follow TASK.md and run the supplied checks.

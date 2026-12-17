@@ -1,0 +1,1 @@
+Clients sometimes resend a request after losing its response. Update the existing engine so request keys prevent duplicate effects and detect conflicting reuse. A duplicate must receive the original response even if the reservation later changes. Preserve earlier behavior and processing speed. Follow TASK.md and run the supplied checks.
