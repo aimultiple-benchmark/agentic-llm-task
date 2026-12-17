@@ -49,5 +49,5 @@ Each program has 30 recorded replays, for 4,680 in this comparison. The latency 
 
 In [results.csv](results.csv), `program_id` identifies the stage or directed handover. `model_key` is the model doing the work and `donor_model_key` identifies the previous author in a handover. A handover starts from the donor’s Stage 3 code and implements Stage 4. Host groups identify the original measurement environment. Timings are unadjusted across hosts.
 
-This is Task 3 of the four-task benchmark, data version 3.
+This is Task 3 of the four-task benchmark.
 
