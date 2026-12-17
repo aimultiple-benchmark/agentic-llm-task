@@ -1,10 +1,18 @@
 # AIM-Code Bench · Inventory reservations
 
+**[Download Task 3 data and code (ZIP)](https://github.com/aimultiple-benchmark/agentic-llm-task/releases/download/task3-v3/inventory-task3-v3.zip)** · [Release notes](https://github.com/aimultiple-benchmark/agentic-llm-task/releases/tag/task3-v3)
+
 How well can a coding agent change an inventory engine without breaking earlier behavior? We tested 18 models on four successive requirements. We also asked agents to finish another model’s code.
 
 **[Read SWE-2’s complete session](examples/swe-2/README.md)** · **[Browse all 156 results](results.csv)** · [See the four-task benchmark](https://aimultiple.com/agentic-llm)
 
 The walkthrough follows four prompts in a single Devin CLI session. Expand any of the 38 tool calls to see exactly what the agent read, wrote, changed or ran and what it got back. Each stage links to that version of the code and tests.
+
+## Inside the download
+
+Choose a `program_id` in `results.csv` and open its folder in `programs/`. Start with `conversation.md` for the prompt and replies. Match the step numbers to `trajectory.jsonl` for tool inputs and outputs. The same folder contains the submitted code, tests and 30 replay records. For handovers, `donor/` shows the starting project.
+
+The ZIP includes benchmark workloads, recorded responses, reference code and file checksums. The `history/` folders keep additional attempts and evaluations separate from the 156 results in version 3.
 
 ## The four stages
 
